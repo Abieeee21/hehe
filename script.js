@@ -7,97 +7,91 @@ const nextButton = document.getElementById("nextButton");
 const imageButton = document.getElementById("imageButton");
 
 
-// =============================
-// YOUR IMAGE BUTTON FILES
-// =============================
-
+// Your special clickable images
 const buttonImages = {
-
     2: "images/2tur.png",
-
     14: "images/14sticker.png"
-
 };
 
 
-// =============================
-// GO TO NEXT SLIDE
-// =============================
-
 function nextSlide() {
 
-    currentSlide++;
-
-    if (currentSlide > totalSlides) {
+    // Don't allow anything beyond Slide 16
+    if (currentSlide >= totalSlides) {
         return;
     }
 
-
-    // Change main slide image
+    currentSlide++;
 
     slideImage.src = `images/${currentSlide}.png`;
 
 
-    // Remove previous button positioning
-
-    imageButton.classList.remove(
-        "slide2-button",
-        "slide14-button"
-    );
-
-
-    // =============================
+    // =========================
     // SLIDE 2
-    // =============================
+    // =========================
 
     if (currentSlide === 2) {
 
+        // Completely disable Next button
         nextButton.style.display = "none";
+        nextButton.style.pointerEvents = "none";
 
+        // Show Slide 2 image button
         imageButton.src = buttonImages[2];
-
-        imageButton.classList.add("slide2-button");
-
         imageButton.style.display = "block";
+        imageButton.style.pointerEvents = "auto";
+
+        imageButton.classList.remove("slide14-button");
+        imageButton.classList.add("slide2-button");
     }
 
 
-    // =============================
+    // =========================
     // SLIDE 14
-    // =============================
+    // =========================
 
     else if (currentSlide === 14) {
 
+        // Completely disable Next button
         nextButton.style.display = "none";
+        nextButton.style.pointerEvents = "none";
 
+        // Show Slide 14 image button
         imageButton.src = buttonImages[14];
-
-        imageButton.classList.add("slide14-button");
-
         imageButton.style.display = "block";
+        imageButton.style.pointerEvents = "auto";
+
+        imageButton.classList.remove("slide2-button");
+        imageButton.classList.add("slide14-button");
     }
 
 
-    // =============================
+    // =========================
     // NORMAL SLIDES
-    // =============================
+    // =========================
 
     else if (currentSlide < 16) {
 
+        // Enable Next button
         nextButton.style.display = "block";
+        nextButton.style.pointerEvents = "auto";
 
+        // Hide image button
         imageButton.style.display = "none";
+        imageButton.style.pointerEvents = "none";
     }
 
 
-    // =============================
-    // FINAL SLIDE
-    // =============================
+    // =========================
+    // SLIDE 16
+    // =========================
 
     else {
 
         nextButton.style.display = "none";
+        nextButton.style.pointerEvents = "none";
 
         imageButton.style.display = "none";
+        imageButton.style.pointerEvents = "none";
     }
 }
