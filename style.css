@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#slideshow {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+#slideImage {
+    width: 100vw;
+    height: 100vh;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================
+   NORMAL NEXT BUTTON
+   ========================= */
+
+#nextButton {
+    position: absolute;
+
+    bottom: 10px;
+    left: 59%;
+
+    transform: translateX(-50%);
+
+    padding: 14px 35px;
+
+    font-size: 18px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: white;
+    color: #d6336c;
+
+    cursor: pointer;
+
+    z-index: 10;
+}
+
+
+/* =========================
+   IMAGE BUTTON
+   ========================= */
+
+#imageButton {
+    position: absolute;
+
+    display: none;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    width: 50px;
+}
+
+
+/* =========================
+   SLIDE 2 BUTTON POSITION
+   ========================= */
+
+.slide2-button {
+    position: absolute !important;
+
+    width: 300px !important;
+    height: auto !important;
+
+    left: 50% !important;
+    bottom: 80px !important;
+
+    transform: translateX(-50%) !important;
+
+    cursor: pointer;
+
+    z-index: 20;
+}
+
+
+/* =========================
+   SLIDE 14 BUTTON POSITION
+   ========================= */
+
+.slide14-button {
+    position: absolute !important;
+
+    width: 330px !important;
+    height: auto !important;
+
+    left: 55% !important;
+    top: 45% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    cursor: pointer;
+
+    z-index: 20;
+}
