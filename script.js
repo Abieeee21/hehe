@@ -31,7 +31,7 @@ function nextSlide() {
     // =========================
 
     if (currentSlide === 2) {
-
+        slideImage.src = `images/2.png`;
         // Completely disable Next button
         nextButton.style.display = "none";
         nextButton.style.pointerEvents = "none";
