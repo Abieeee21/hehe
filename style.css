@@ -104,3 +104,20 @@ body {
 
     z-index: 20;
 }
+/* MOBILE NEXT BUTTON */
+@media (max-width: 600px) {
+
+    #nextButton {
+        position: fixed !important;
+
+        left: auto !important;
+        right: 20px !important;
+
+        bottom: 30px !important;
+
+        transform: none !important;
+
+        z-index: 99999 !important;
+    }
+
+}
