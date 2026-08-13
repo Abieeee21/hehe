@@ -20,8 +20,7 @@ body {
 #slideImage {
     width: 100vw;
     height: 100vh;
-
-    object-fit: contain;
+    object-fit: cover;
 
     display: block;
 }
@@ -32,28 +31,27 @@ body {
    ========================= */
 
 #nextButton {
-    position: absolute;
+    position: fixed;
 
-    bottom: 10px;
-    left: 59%;
+    bottom: 25px;
+    left: 50%;
 
     transform: translateX(-50%);
 
-    padding: 14px 35px;
+    padding: 15px 40px;
 
-    font-size: 18px;
+    font-size: 20px;
 
     border: none;
     border-radius: 30px;
 
     background: white;
-    color: #d6336c;
+    color: black;
 
     cursor: pointer;
 
-    z-index: 10;
+    z-index: 9999;
 }
-
 
 /* =========================
    IMAGE BUTTON
